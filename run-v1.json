@@ -1,0 +1,12 @@
+{
+  "model": "gpt-4o-mini",
+  "request_id": "gen-1797264393-LUGe8USdxaUrFSGYXV7J",
+  "temperature": 0.2,
+  "max_tokens": 800,
+  "prompt_tokens": 141,
+  "completion_tokens": 193,
+  "total_tokens": 334,
+  "system": "Ты помощник по бытовым привычкам.",
+  "json_ok": true,
+  "saved_to": "response-v1.json"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "gpt-4o-mini",
+  "request_id": "gen-1797264431-YhYwJcEqbL7uxGj7qc0t",
+  "temperature": 0.2,
+  "max_tokens": 800,
+  "prompt_tokens": 398,
+  "completion_tokens": 151,
+  "total_tokens": 549,
+  "system": "Ты тренер бытовых привычек. Пишешь инструкции на один офисный день: только бутылка воды, стакан и будильник телефона. Каждый шаг — одно действие, в нём есть время и объём. Без медицинских советов.",
+  "json_ok": true,
+  "saved_to": "response-v2.json"
+}
